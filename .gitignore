@@ -7,6 +7,7 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Dependências e build
 node_modules
 .DS_Store
 dist
@@ -14,7 +15,18 @@ dist-ssr
 coverage
 *.local
 
-# Editor directories and files
+# Variáveis de ambiente
+.env
+.env.local
+.env.*.local
+
+# Testes (caso adicione depois)
+/cypress/videos/
+/cypress/screenshots/
+test-results/
+playwright-report/
+
+# Editores e IDEs
 .vscode/*
 !.vscode/extensions.json
 .idea
@@ -24,16 +36,5 @@ coverage
 *.sln
 *.sw?
 
-*.tsbuildinfo
-
-.eslintcache
-
-# Cypress
-/cypress/videos/
-/cypress/screenshots/
-
-# Vitest
-__screenshots__/
-
-# Vite
+# Timestamp do Vite
 *.timestamp-*-*.mjs
